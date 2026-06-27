@@ -137,7 +137,7 @@ if hasDrawing then
         crossV=Drawing.new("Line"); crossV.Visible=false; crossV.Thickness=1.5; crossV.Color=Color3.fromRGB(255,255,255); crossV.Transparency=1
         crossDot=Drawing.new("Circle"); crossDot.Visible=false; crossDot.Filled=true
         crossDot.Color=Color3.fromRGB(255,255,255); crossDot.Radius=2; crossDot.NumSides=16; crossDot.Transparency=1
-        wmLbl=Drawing.new("Text"); wmLbl.Visible=true; wmLbl.Text="⚡ APEX v4.1 | Claude×Grok"
+        wmLbl=Drawing.new("Text"); wmLbl.Visible=true; wmLbl.Text="⚡ APEX v4.1 | Swelo"
         wmLbl.Size=15; wmLbl.Font=2; wmLbl.Color=Color3.fromRGB(255,255,255)
         wmLbl.Outline=true; wmLbl.OutlineColor=Color3.fromRGB(0,0,0)
         wmLbl.Position=Vector2.new(8,8); wmLbl.Transparency=1
